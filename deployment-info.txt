@@ -7,7 +7,7 @@ GitHub Repository:
 https://github.com/Alejandrohv2000/vikunja-final-project
 
 AWS Deployment URL:
-Not deployed yet
+http://18.215.163.33:3456/
 
 GitHub Actions Deployment Run:
 Not available yet
