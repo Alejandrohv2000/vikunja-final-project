@@ -55,3 +55,10 @@ PLAN.md
 plans/
 /.crush/
 /.playwright-mcp
+
+# Local Docker database and uploads
+/db/
+/files/
+
+# Environment variables and secrets
+.env
