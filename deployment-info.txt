@@ -1,0 +1,13 @@
+
+Student: Alejandro Herrera
+
+Application: Vikunja
+
+GitHub Repository:
+https://github.com/Alejandrohv2000/vikunja-final-project
+
+AWS Deployment URL:
+Not deployed yet
+
+GitHub Actions Deployment Run:
+Not available yet
